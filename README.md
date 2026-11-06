@@ -5,7 +5,7 @@
   <summary>
     
   </summary>
-Nothing to say
+Nothing to say!
 </details>
 <img align='right' width='50%' alt='readme' src="https://stats-nine-kappa.vercel.app/api?username=Stan370&include_all_commits=false&rank_icon=github" />
 
